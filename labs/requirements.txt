@@ -1,0 +1,20 @@
+# Book-wide package superset for the AI-103 companion labs (last updated: December 2026).
+# Per-chapter folders pin exact versions once verified; record them in Appendix G.
+azure-identity
+azure-ai-projects
+azure-ai-agents
+azure-ai-evaluation
+azure-search-documents
+azure-ai-contentsafety
+azure-ai-textanalytics
+azure-ai-documentintelligence
+azure-cognitiveservices-speech
+azure-monitor-opentelemetry
+openai
+pydantic>=2
+python-dotenv
+tiktoken
+tenacity
+fastapi
+uvicorn
+pytest

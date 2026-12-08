@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="560" viewBox="0 0 820 560" role="img" aria-labelledby="t d">
+<title id="t">Figure 20.2: Decisive constraints</title>
+<desc id="d">Diagram for Figure 20.2 — Decisive constraints. Independently created for the AI-103 study guide.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#1368AA"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="0" y="0" width="820" height="54" fill="#0B2545"/>
+<text x="24" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Figure 20.2 · Decisive constraints</text>
+<line x1="410" y1="307" x2="410" y2="117" stroke="#1368AA" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="325" y="81" width="170" height="72" rx="12" fill="#E3F6F3" stroke="#13A89E" stroke-width="2"/>
+<text x="410.0" y="117.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">Data residency</text>
+<line x1="410" y1="307" x2="611" y2="189" stroke="#1368AA" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="526" y="153" width="170" height="72" rx="12" fill="#E3F6F3" stroke="#13A89E" stroke-width="2"/>
+<text x="610.5397752530496" y="188.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">Network isolation</text>
+<line x1="410" y1="307" x2="660" y2="349" stroke="#1368AA" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="575" y="313" width="170" height="72" rx="12" fill="#E3F6F3" stroke="#13A89E" stroke-width="2"/>
+<text x="660.0690094746378" y="340.9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">Latency and</text>
+<text x="660.0690094746378" y="357.7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">throughput</text>
+<line x1="410" y1="307" x2="521" y2="478" stroke="#1368AA" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="436" y="442" width="170" height="72" rx="12" fill="#E3F6F3" stroke="#13A89E" stroke-width="2"/>
+<text x="521.2911790836537" y="478.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">Cost ceiling</text>
+<line x1="410" y1="307" x2="299" y2="478" stroke="#1368AA" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="214" y="442" width="170" height="72" rx="12" fill="#E3F6F3" stroke="#13A89E" stroke-width="2"/>
+<text x="298.7088209163463" y="478.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">Human oversight</text>
+<line x1="410" y1="307" x2="160" y2="349" stroke="#1368AA" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="75" y="313" width="170" height="72" rx="12" fill="#E3F6F3" stroke="#13A89E" stroke-width="2"/>
+<text x="159.93099052536223" y="349.3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">Exactness</text>
+<line x1="410" y1="307" x2="209" y2="189" stroke="#1368AA" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="124" y="153" width="170" height="72" rx="12" fill="#E3F6F3" stroke="#13A89E" stroke-width="2"/>
+<text x="209.46022474695033" y="188.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1D2433" text-anchor="middle" dominant-baseline="middle">Accessibility</text>
+<circle cx="410" cy="307" r="88" fill="#0B2545"/>
+<text x="410.0" y="307.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Scenario</text>
+<text x="804" y="548" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#5B6575" text-anchor="end">AI-103 Independent Study Guide · Last updated December 2026</text>
+</svg>

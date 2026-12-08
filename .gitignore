@@ -1,0 +1,30 @@
+# Build output
+build/
+dist/
+*.epub
+*.pdf
+!assets/**/*.pdf
+
+# Generator intermediates
+scripts/generate/toc.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local config — never commit keys or connection strings
+.env
+.env.*
+!.env.example
+*.pem
+local.settings.json
+.azure/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

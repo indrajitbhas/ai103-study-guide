@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" rx="24" fill="#DCEFFB"/>
+<circle cx="300" cy="230" r="110" fill="#1368AA" fill-opacity="0.55"/>
+<path d="M110 520 C130 380 470 380 490 520 Z" fill="#1368AA" fill-opacity="0.55"/>
+<text x="300" y="570" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" fill="#0B2545">Replace with author photo (min. 1200 px)</text>
+</svg>

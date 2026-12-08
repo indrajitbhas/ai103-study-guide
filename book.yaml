@@ -1,0 +1,109 @@
+# Book metadata — single source of truth for build scripts, KDP listing, and Pandoc.
+# Last updated: December 2026
+
+title: "Developing AI Apps and Agents on Azure"
+subtitle: "An Independent AI-103 Study Guide with Python Labs and Practice Questions"
+author:
+  name: "Indrajit Bhaskaran"
+  location: "Bangalore, India"
+  github: "https://github.com/indrajitbhas"
+  linkedin: "https://www.linkedin.com/in/indrajitbhaskaran"
+publisher: "Indrajit Bhaskaran (independent)"
+edition: "First Edition"
+version: "1.0.0-draft"
+status: "manuscript-in-progress"
+last_updated: "December 2026"
+copyright_year: 2026
+language: "en-US"
+rights: "© 2026 Indrajit Bhaskaran. All rights reserved. Code samples under the MIT License."
+
+exam:
+  code: "AI-103"
+  name: "Developing AI Apps and Agents on Azure"
+  skills_baseline: "2026-04-16"
+  study_guide_url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103"
+  passing_score: 700
+  domains:
+    - name: "Plan and manage an Azure AI solution"
+      weight: "25–30%"
+      chapters: [1, 2, 3, 4, 18]
+    - name: "Implement generative AI and agentic solutions"
+      weight: "30–35%"
+      chapters: [5, 6, 7, 8, 9, 10, 11, 12]
+    - name: "Implement computer vision solutions"
+      weight: "10–15%"
+      chapters: [13, 14]
+    - name: "Implement text analysis solutions"
+      weight: "10–15%"
+      chapters: [15, 16]
+    - name: "Implement information extraction solutions"
+      weight: "10–15%"
+      chapters: [6, 17]
+
+identifiers:
+  isbn_paperback: "ISBN-PLACEHOLDER"      # Free KDP ISBN or your own; must not be reused across formats
+  isbn_hardcover: "ISBN-PLACEHOLDER"      # Optional
+  asin_kindle: "assigned-by-amazon"       # Kindle eBooks do not require an ISBN
+
+kdp:
+  marketplace_primary: "Amazon.com"
+  categories:                              # Choose up to three in KDP's category browser
+    - "Computers & Technology > Certification > Microsoft"
+    - "Computers & Technology > Networking & Cloud Computing > Cloud Computing"
+    - "Computers & Technology > Computer Science > AI & Machine Learning"
+  bisac:
+    - "COM089000"   # COMPUTERS / Cloud Computing (verify current code list before upload)
+    - "COM004000"   # COMPUTERS / Artificial Intelligence / General
+    - "COM055000"   # COMPUTERS / Certification Guides / General
+  keywords:                                # Exactly seven backend keyword slots
+    - "AI-103 exam study guide"
+    - "Azure AI app and agent developer"
+    - "Microsoft Foundry agents Python"
+    - "retrieval augmented generation Azure AI Search"
+    - "Azure OpenAI prompt engineering"
+    - "Azure certification practice questions"
+    - "generative AI developer handbook"
+  audience: "Adult; professional developers and cloud engineers"
+  reading_age: "18+"
+  adult_content: false
+  ai_generated_content_disclosure: "Text and images written and designed by the author; record any AI-assisted content in KDP's disclosure form."
+  pricing_notes: "Choose the 70% Kindle royalty band only if list price is within Amazon's allowed range for the marketplace."
+
+print:
+  trim_size: "7.5 x 9.25 in"
+  interior: "black-and-white"
+  paper: "white"
+  bleed: false
+  cover_finish: "matte"
+  estimated_pages: 480
+  spine_width_in: 1.08                     # 480 pages x 0.002252 in (white paper); recompute with KDP calculator
+  margins_in: { inside: 0.875, outside: 0.625, top: 0.75, bottom: 0.75 }
+
+ebook:
+  format: "EPUB 3 (reflowable)"
+  cover_px: [1600, 2560]                   # 1:1.6 ratio recommended by KDP
+  cover_file: "assets/images/cover/front-cover.png"
+  drm: false
+
+files:
+  cover_front: "assets/images/cover/front-cover.svg"
+  cover_back: "assets/images/cover/back-cover.svg"
+  cover_spine: "assets/images/cover/spine.svg"
+  front_matter: "front-matter/"
+  parts:
+    - { dir: "part-01-design",      title: "Part I — Design a Dependable AI Application",               chapters: [1, 2, 3, 4] }
+    - { dir: "part-02-generative",  title: "Part II — Build Grounded Generative Applications",            chapters: [5, 6, 7, 8] }
+    - { dir: "part-03-agents",      title: "Part III — Develop Controlled Agent Workflows",               chapters: [9, 10, 11, 12] }
+    - { dir: "part-04-multimodal",  title: "Part IV — Work with Images, Video, Text, and Speech",         chapters: [13, 14, 15, 16] }
+    - { dir: "part-05-extraction",  title: "Part V — Extract Information and Govern the Complete System", chapters: [17, 18] }
+    - { dir: "part-06-exam-prep",   title: "Part VI — Prepare for the Exam",                              chapters: [19, 20, 21, 22] }
+  back_matter: "back-matter/"
+
+description: >-
+  Build the skills Microsoft Exam AI-103 measures by building a real system. In this independent, hands-on study guide you
+  design, secure, and ship an AI platform for Tidewater Logistics, a fictional shipping company: a grounded
+  retrieval-augmented support assistant, controlled agents with human approvals, computer-vision, text-analysis, and speech
+  features, and document-extraction pipelines, all on Microsoft Foundry and Azure AI services, all in Python. Each of the
+  22 chapters maps to the skills measured as of April 16, 2026 and includes labs with expected results and cleanup steps,
+  review questions with full explanations, and original architecture diagrams. Part VI adds a capstone, decision drills,
+  a 20-question practice assessment, and a final review. Not affiliated with or endorsed by Microsoft.

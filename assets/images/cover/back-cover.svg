@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2288" height="2850" viewBox="0 0 2288 2850">
+<rect width="2288" height="2850" fill="#0B2545"/>
+<rect x="0" y="0" width="2288" height="30" fill="#13A89E"/>
+<text x="220" y="330" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF" xml:space="preserve">Build the skills Exam AI-103 measures</text>
+<text x="220" y="422" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF" xml:space="preserve">by building a real system.</text>
+<text x="220" y="514" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve"></text>
+<text x="220" y="580" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">Across 22 chapters you design, secure, and ship an AI platform for</text>
+<text x="220" y="646" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">Tidewater Logistics, a fictional shipping company: a grounded RAG</text>
+<text x="220" y="712" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">assistant, controlled agents with approvals, vision, text, and speech</text>
+<text x="220" y="778" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">features, and document extraction pipelines, all on Microsoft Foundry</text>
+<text x="220" y="844" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">and Azure AI services, all in Python.</text>
+<text x="220" y="910" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve"></text>
+<text x="220" y="976" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#F4A259" xml:space="preserve">Inside you will find:</text>
+<text x="220" y="1042" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">  ■  Hands-on Python labs with expected results and cleanup steps</text>
+<text x="220" y="1108" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">  ■  Architecture decisions explained under cost, security, and latency</text>
+<text x="220" y="1174" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">  ■  95 original review questions with full explanations</text>
+<text x="220" y="1240" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">  ■  A 20-question practice assessment and remediation plan</text>
+<text x="220" y="1306" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="normal" fill="#DCEFFB" xml:space="preserve">  ■  An exam-skill coverage map aligned to the April 16, 2026 outline</text>
+<rect x="220" y="1432" width="1850" height="4" fill="#13A89E"/>
+<text x="220" y="1532" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#FFFFFF">About the author</text>
+<text x="220" y="1602" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="40" fill="#DCEFFB">Indrajit Bhaskaran is a Bangalore-based Principal Software Engineer</text>
+<text x="220" y="1660" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="40" fill="#DCEFFB">with two decades in software and more than six years leading product</text>
+<text x="220" y="1718" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="40" fill="#DCEFFB">architecture. He focuses on generative AI on Azure: agent workflows,</text>
+<text x="220" y="1776" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="40" fill="#DCEFFB">RAG with Azure AI Search, and prompt engineering in Microsoft Foundry.</text>
+<rect x="1468" y="2290" width="600" height="360" fill="#FFFFFF"/>
+<text x="1768.0" y="2470.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="30" fill="#5B6575">ISBN barcode area</text>
+<text x="1768.0" y="2514.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" fill="#5B6575">(left blank for KDP)</text>
+<text x="220" y="2520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="38" fill="#FFFFFF">Computers / Cloud Computing</text>
+<text x="220" y="2580" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="38" fill="#FFFFFF">Computers / Artificial Intelligence</text>
+<text x="220" y="2650" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="30" fill="#F4A259">Last updated December 2026 · github.com/indrajitbhas/ai103-study-guide</text>
+</svg>

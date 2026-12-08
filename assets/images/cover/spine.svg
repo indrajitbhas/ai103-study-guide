@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="2850" viewBox="0 0 324 2850">
+<rect width="324" height="2850" fill="#0B2545"/>
+<rect x="0" y="0" width="324" height="30" fill="#13A89E"/>
+<g transform="translate(162.0,1425.0) rotate(90)">
+<text x="-1180" y="16" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#F4A259">AI-103</text>
+<text x="-940" y="16" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="58" font-weight="bold" fill="#FFFFFF">Developing AI Apps and Agents on Azure</text>
+<text x="760" y="16" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="44" fill="#DCEFFB">Bhaskaran</text>
+</g></svg>

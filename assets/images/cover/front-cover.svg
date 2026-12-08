@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2560" viewBox="0 0 1600 2560">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2545"/><stop offset="1" stop-color="#06162B"/></linearGradient></defs>
+<rect width="1600" height="2560" fill="url(#bg)"/>
+<rect x="0" y="0" width="1600" height="22" fill="#13A89E"/>
+<rect x="110" y="150" width="330" height="96" rx="48" fill="none" stroke="#F4A259" stroke-width="5"/>
+<text x="275" y="214" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#F4A259">AI-103</text>
+<text x="470" y="212" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="38" fill="#DCEFFB">Exam Study Guide</text>
+<text x="110" y="470" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="118" font-weight="bold" fill="#FFFFFF">Developing AI Apps</text>
+<text x="110" y="610" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="118" font-weight="bold" fill="#FFFFFF">and Agents on Azure</text>
+<rect x="110" y="710" width="260" height="10" fill="#13A89E"/>
+<text x="110" y="810" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="54" fill="#DCEFFB">An Independent AI-103 Study Guide</text>
+<text x="110" y="882" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="54" fill="#DCEFFB">with Python Labs and Practice Questions</text>
+<line x1="800" y1="1560" x2="658" y2="1404" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="800" y1="1560" x2="984" y2="1456" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="800" y1="1560" x2="861" y2="1763" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="589" y1="1574" x2="476" y2="1698" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="589" y1="1574" x2="463" y2="1457" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="589" y1="1574" x2="679" y2="1734" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="658" y1="1404" x2="608" y2="1264" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="658" y1="1404" x2="833" y2="1351" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="833" y1="1351" x2="843" y2="1210" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="833" y1="1351" x2="984" y2="1456" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="984" y1="1456" x2="1058" y2="1320" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="984" y1="1456" x2="996" y2="1639" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="996" y1="1639" x2="1082" y2="1772" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="996" y1="1639" x2="861" y2="1763" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="861" y1="1763" x2="879" y2="1903" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="861" y1="1763" x2="679" y2="1734" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="679" y1="1734" x2="640" y2="1874" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="476" y1="1698" x2="357" y2="1717" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="463" y1="1457" x2="349" y2="1427" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="608" y1="1264" x2="514" y2="1187" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="608" y1="1264" x2="843" y2="1210" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="843" y1="1210" x2="787" y2="1090" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="843" y1="1210" x2="1066" y2="1172" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="1058" y1="1320" x2="1066" y2="1172" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="1058" y1="1320" x2="1243" y2="1403" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="1152" y1="1541" x2="1243" y2="1403" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="1152" y1="1541" x2="1251" y2="1693" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="1082" y1="1772" x2="1086" y2="1933" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="1082" y1="1772" x2="1251" y2="1693" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="879" y1="1903" x2="813" y2="2030" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="879" y1="1903" x2="1086" y2="1933" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="640" y1="1874" x2="534" y2="1948" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="640" y1="1874" x2="813" y2="2030" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="349" y1="1427" x2="514" y2="1187" stroke="#DCEFFB" stroke-opacity="0.35" stroke-width="3"/>
+<line x1="800" y1="1560" x2="589" y2="1574" stroke="#13A89E" stroke-opacity="0.8" stroke-width="5"/>
+<line x1="800" y1="1560" x2="658" y2="1404" stroke="#13A89E" stroke-opacity="0.8" stroke-width="5"/>
+<line x1="800" y1="1560" x2="833" y2="1351" stroke="#13A89E" stroke-opacity="0.8" stroke-width="5"/>
+<line x1="800" y1="1560" x2="984" y2="1456" stroke="#13A89E" stroke-opacity="0.8" stroke-width="5"/>
+<line x1="800" y1="1560" x2="996" y2="1639" stroke="#13A89E" stroke-opacity="0.8" stroke-width="5"/>
+<line x1="800" y1="1560" x2="861" y2="1763" stroke="#13A89E" stroke-opacity="0.8" stroke-width="5"/>
+<line x1="800" y1="1560" x2="679" y2="1734" stroke="#13A89E" stroke-opacity="0.8" stroke-width="5"/>
+<circle cx="800" cy="1560" r="70" fill="#13A89E" fill-opacity="0.18"/>
+<circle cx="800" cy="1560" r="34" fill="#F4A259"/>
+<circle cx="589" cy="1574" r="20" fill="#F4A259" fill-opacity="0.9"/>
+<circle cx="658" cy="1404" r="12" fill="#DCEFFB" fill-opacity="0.9"/>
+<circle cx="833" cy="1351" r="9" fill="#1368AA" fill-opacity="0.9"/>
+<circle cx="984" cy="1456" r="9" fill="#13A89E" fill-opacity="0.9"/>
+<circle cx="996" cy="1639" r="20" fill="#F4A259" fill-opacity="0.9"/>
+<circle cx="861" cy="1763" r="20" fill="#DCEFFB" fill-opacity="0.9"/>
+<circle cx="679" cy="1734" r="16" fill="#1368AA" fill-opacity="0.9"/>
+<circle cx="476" cy="1698" r="9" fill="#13A89E" fill-opacity="0.9"/>
+<circle cx="463" cy="1457" r="20" fill="#F4A259" fill-opacity="0.9"/>
+<circle cx="608" cy="1264" r="9" fill="#DCEFFB" fill-opacity="0.9"/>
+<circle cx="843" cy="1210" r="12" fill="#1368AA" fill-opacity="0.9"/>
+<circle cx="1058" cy="1320" r="12" fill="#13A89E" fill-opacity="0.9"/>
+<circle cx="1152" cy="1541" r="9" fill="#F4A259" fill-opacity="0.9"/>
+<circle cx="1082" cy="1772" r="9" fill="#DCEFFB" fill-opacity="0.9"/>
+<circle cx="879" cy="1903" r="12" fill="#1368AA" fill-opacity="0.9"/>
+<circle cx="640" cy="1874" r="9" fill="#13A89E" fill-opacity="0.9"/>
+<circle cx="534" cy="1948" r="16" fill="#F4A259" fill-opacity="0.9"/>
+<circle cx="357" cy="1717" r="12" fill="#DCEFFB" fill-opacity="0.9"/>
+<circle cx="349" cy="1427" r="20" fill="#1368AA" fill-opacity="0.9"/>
+<circle cx="514" cy="1187" r="20" fill="#13A89E" fill-opacity="0.9"/>
+<circle cx="787" cy="1090" r="12" fill="#F4A259" fill-opacity="0.9"/>
+<circle cx="1066" cy="1172" r="12" fill="#DCEFFB" fill-opacity="0.9"/>
+<circle cx="1243" cy="1403" r="9" fill="#1368AA" fill-opacity="0.9"/>
+<circle cx="1251" cy="1693" r="16" fill="#13A89E" fill-opacity="0.9"/>
+<circle cx="1086" cy="1933" r="12" fill="#F4A259" fill-opacity="0.9"/>
+<circle cx="813" cy="2030" r="12" fill="#DCEFFB" fill-opacity="0.9"/>
+<text x="110" y="2140" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#E3F6F3">■ Foundry projects</text>
+<text x="580" y="2140" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#E3F6F3">■ RAG + AI Search</text>
+<text x="1050" y="2140" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#E3F6F3">■ Agents + tools</text>
+<text x="110" y="2195" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#E3F6F3">■ Vision · Text · Speech</text>
+<text x="580" y="2195" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#E3F6F3">■ Doc extraction</text>
+<rect x="900" y="2240" width="590" height="80" rx="16" fill="#F4A259"/>
+<text x="1195" y="2292" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#0B2545">Last updated December 2026</text>
+<text x="110" y="2300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF">Indrajit Bhaskaran</text>
+<text x="110" y="2440" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" fill="#DCEFFB" fill-opacity="0.75">Independent publication · Not affiliated with or endorsed by Microsoft · Skills measured as of April 16, 2026</text>
+</svg>
