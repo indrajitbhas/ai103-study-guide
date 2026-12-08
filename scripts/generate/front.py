@@ -183,7 +183,13 @@ def lof_md():
 
 
 TABLES = [
-("1.1", "Task inventory template", "Chapter 1", "Planned"), ("1.2", "Model selection matrix", "Chapter 1", "Planned"),
+("1.1", "AI capability areas and Tidewater examples", "Chapter 1", "Included"),
+("1.2", "Levels of the Azure hierarchy", "Chapter 1", "Included"),
+("1.3", "Model deployment types compared", "Chapter 1", "Included"),
+("1.4", "Foundry Tools and when to use them", "Chapter 1", "Included"),
+("1.5", "SDKs and APIs for Foundry development", "Chapter 1", "Included"),
+("1.6", "Responsible AI principles in practice", "Chapter 1", "Included"),
+("1.7", "Tidewater requirement-to-service map", "Chapter 1", "Included"),
 ("2.1", "Foundry deployment types compared", "Chapter 2", "Planned"), ("3.1", "Role matrix for developer, application, and agent personas", "Chapter 3", "Planned"),
 ("4.1", "Workload profiles and recommended deployment options", "Chapter 4", "Planned"), ("5.1", "Generation parameter profiles", "Chapter 5", "Planned"),
 ("6.1", "Index field attributes and their uses", "Chapter 6", "Planned"), ("7.1", "Retrieval modes compared", "Chapter 7", "Planned"),

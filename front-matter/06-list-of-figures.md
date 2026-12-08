@@ -5,7 +5,13 @@
 | Figure | Caption | Chapter |
 |---|---|---|
 | 1.1 | The requirement-to-architecture workflow used throughout the book | 1 |
-| 1.2 | Model and tool families available in Microsoft Foundry | 1 |
+| 1.2 | The five AI capability areas mapped to the Tidewater assistant | 1 |
+| 1.3 | The Azure hierarchy: tenant, subscription, resource group, and resource | 1 |
+| 1.4 | A Foundry resource hosts shared services and one or more projects | 1 |
+| 1.5 | From model discovery to a working client application | 1 |
+| 1.6 | Model and tool families available in Microsoft Foundry | 1 |
+| 1.7 | The six responsible AI principles applied throughout the book | 1 |
+| 1.8 | Questions that turn a requirement into a service choice | 1 |
 | 2.1 | Layers of the Azure and Microsoft Foundry resource hierarchy | 2 |
 | 2.2 | A CI/CD pipeline that gates deployment on evaluation results | 2 |
 | 3.1 | Layered security controls for an AI application | 3 |

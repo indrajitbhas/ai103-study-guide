@@ -16,9 +16,9 @@ F = {}
 COVERAGE = [
 ("Plan and manage an Azure AI solution (25–30%)", [
   ("Choose Foundry services for generative AI and agents", "Model selection (LLM, SLM, multimodal, Foundry Tools); service choice for generation, grounding, vector search, agents, multimodal; retrieval and indexing method; memory, tool, and knowledge integration", "1, 6, 9, 11"),
-  ("Set up AI solutions in Foundry", "Infrastructure design; deployment options; model and agent deployment configuration; CI/CD integration", "2, 4, 19"),
-  ("Manage, monitor, and secure AI systems", "Quotas, scaling, rate limits, cost; model performance, drift, safety, grounding monitoring; ingestion quality and index health; managed identity, private networking, keyless access, roles", "3, 4, 6, 8, 12"),
-  ("Implement responsible AI across generative and agentic systems", "Safety filters, guardrails, moderation; evaluators and safety evaluations; trace logging, provenance, approvals; oversight modes and tool-access controls", "8, 10, 12, 18"),
+  ("Set up AI solutions in Foundry", "Infrastructure design; deployment options; model and agent deployment configuration; CI/CD integration", "1, 2, 4, 19"),
+  ("Manage, monitor, and secure AI systems", "Quotas, scaling, rate limits, cost; model performance, drift, safety, grounding monitoring; ingestion quality and index health; managed identity, private networking, keyless access, roles", "1, 3, 4, 6, 8, 12"),
+  ("Implement responsible AI across generative and agentic systems", "Safety filters, guardrails, moderation; evaluators and safety evaluations; trace logging, provenance, approvals; oversight modes and tool-access controls", "1, 8, 10, 12, 18"),
 ]),
 ("Implement generative AI and agentic solutions (30–35%)", [
   ("Build generative applications by using Foundry", "Deploy and consume LLMs, small, code, and multimodal models; RAG; workflows and multistep pipelines; evaluation including fabrication detection; SDK and connector integration; connecting apps to projects", "2, 5, 7, 8"),

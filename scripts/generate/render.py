@@ -112,7 +112,34 @@ def svg_hub(title, nodes, fig_label):
     return _frame(width, height, title, "\n".join(parts), fig_label)
 
 
-RENDERERS = {"flow": svg_flow, "layers": svg_layers, "hub": svg_hub}
+def svg_nested(title, nodes, fig_label):
+    """Container diagram. nodes[0] is the outer container label; each further node is
+    "Box title|item; item; item" and is drawn as an inner box with a bullet list."""
+    outer, boxes = nodes[0], [n.split("|", 1) for n in nodes[1:]]
+    cols = min(len(boxes), 3)
+    rows = (len(boxes) + cols - 1) // cols
+    bw, gap = 250, 26
+    max_items = max(len(b[1].split(";")) for b in boxes)
+    bh = 64 + max_items * 26
+    width = cols * bw + (cols - 1) * gap + 2 * 50
+    height = 54 + 30 + 56 + rows * (bh + gap) + 30
+    parts = [f'<rect x="24" y="78" width="{width - 48}" height="{height - 78 - 34}" rx="18" fill="{PALETTE["sand"]}" '
+             f'stroke="{PALETTE["amber"]}" stroke-width="2.5"/>',
+             _text_block(width / 2, 108, outer, size=18, color=PALETTE["navy"], width=80, weight="700")]
+    for i, (head, items) in enumerate(boxes):
+        r, c = divmod(i, cols)
+        x, y = 50 + c * (bw + gap), 140 + r * (bh + gap)
+        fill = [PALETTE["sky"], PALETTE["mint"]][i % 2]
+        parts.append(f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="12" fill="{fill}" stroke="{PALETTE["blue"]}" stroke-width="2"/>')
+        parts.append(f'<rect x="{x}" y="{y}" width="{bw}" height="40" rx="12" fill="{PALETTE["navy"]}"/>')
+        parts.append(_text_block(x + bw / 2, y + 21, head, size=15, color="#FFFFFF", width=30, weight="700"))
+        for k, item in enumerate(s.strip() for s in items.split(";")):
+            parts.append(f'<text x="{x + 16}" y="{y + 66 + k * 26}" font-family="Segoe UI, Helvetica, Arial, sans-serif" '
+                         f'font-size="14" fill="{PALETTE["ink"]}">• {html.escape(item)}</text>')
+    return _frame(width, height, title, "\n".join(parts), fig_label)
+
+
+RENDERERS = {"flow": svg_flow, "layers": svg_layers, "hub": svg_hub, "nested": svg_nested}
 
 
 # ------------------------------------------------------------ markdown helpers
@@ -253,11 +280,14 @@ def write(path, text):
 
 def build_chapter(root, part_dir, part_title, ch):
     d = os.path.join(root, part_dir, f"chapter-{nn(ch['num'])}")
-    write(os.path.join(d, f"chapter-{nn(ch['num'])}.md"), render_chapter(ch, part_title))
-    if ch.get("exercises"):
-        write(os.path.join(d, "exercises.md"), render_exercises(ch))
-    if ch.get("questions"):
-        write(os.path.join(d, "review-questions.md"), render_review(ch))
+    # Chapters marked manual=True have hand-written prose; only their figures are regenerated so that
+    # re-running the generator never overwrites finished manuscript text.
+    if not ch.get("manual"):
+        write(os.path.join(d, f"chapter-{nn(ch['num'])}.md"), render_chapter(ch, part_title))
+        if ch.get("exercises"):
+            write(os.path.join(d, "exercises.md"), render_exercises(ch))
+        if ch.get("questions"):
+            write(os.path.join(d, "review-questions.md"), render_review(ch))
     os.makedirs(os.path.join(d, "images"), exist_ok=True)
     for i, fig in enumerate(ch.get("figures", []), 1):
         label = f"Figure {ch['num']}.{i}"

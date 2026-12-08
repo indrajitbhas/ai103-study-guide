@@ -20,11 +20,14 @@
 
 **[Chapter 1: From Business Requirement to AI Architecture](../part-01-design/chapter-01/chapter-01.md)**
 
-- 1.1 Frame the Problem Before the Technology
-- 1.2 Decompose Requirements into AI Tasks
-- 1.3 Choose the Right Model Type for Each Task
-- 1.4 Map Tasks to Foundry Services
-- 1.5 Record Decisions with an Architecture Decision Record
+- 1.1 Mapping AI Capabilities to Business Needs
+- 1.2 Azure Fundamentals for AI Engineers
+- 1.3 Microsoft Foundry: The AI Development Platform
+- 1.4 The Model Catalog and Deployment
+- 1.5 Foundry Tools
+- 1.6 Developer Tools and SDKs
+- 1.7 Responsible AI Principles
+- 1.8 From Requirements to Architecture: A Decision Framework
 - [Exercises](../part-01-design/chapter-01/exercises.md) · [Review Questions](../part-01-design/chapter-01/review-questions.md)
 
 **[Chapter 2: Establish the Azure and Microsoft Foundry Foundation](../part-01-design/chapter-02/chapter-02.md)**

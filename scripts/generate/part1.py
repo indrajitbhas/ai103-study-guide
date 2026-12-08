@@ -4,91 +4,66 @@ L = "https://learn.microsoft.com/azure/"
 
 CHAPTERS = [
 dict(
+# Chapter 1 prose, exercises, and review questions are hand-written in part-01-design/chapter-01/.
+# manual=True stops the generator from overwriting them; only the figures below are regenerated.
+manual=True,
 num=1, title="From Business Requirement to AI Architecture", domains=[PLAN],
-intro="""Every successful AI application starts long before the first model call. It starts with a business problem that
-someone can describe in plain language, a set of users who will judge the result, and constraints that the solution must
-respect. This chapter teaches you to translate a loosely worded requirement into an architecture you can defend in a design
-review and on the exam. You will learn to separate what the business wants from what a model can reliably deliver, to choose
-between large language models, small language models, multimodal models, and purpose-built Foundry Tools, and to record your
-decisions so that the rest of the book can build on them. Throughout the book we follow Tidewater Logistics, a fictional
-mid-sized freight company that wants an AI assistant for its customer-support, claims, and warehouse teams.""",
+intro="""Hand-written chapter. Turns a business request into an Azure AI architecture using Microsoft Foundry.""",
 objectives=[
-"Decompose a business requirement into AI tasks, inputs, outputs, and measurable success criteria.",
-"Select an appropriate model type (LLM, SLM, multimodal, or Foundry Tool) for each task and justify the trade-offs.",
-"Map tasks to Microsoft Foundry services for generation, grounding, vector search, agents, and multimodal processing.",
-"Produce a lightweight architecture decision record (ADR) that captures assumptions, risks, and open questions.",
+"Map business needs to the five AI capability areas: generative AI and agents, natural language processing, speech, computer vision, and information extraction.",
+"Explain how tenants, subscriptions, resource groups, and resources organise an Azure AI solution.",
+"Describe the Microsoft Foundry resource and project model, its models, agents, tools, and Foundry IQ knowledge, and the Foundry portal workflow.",
+"Choose models from the model catalog, deployment types, and Foundry Tools based on capability, throughput, cost, and data-residency needs.",
+"Apply the six responsible AI principles and record service choices in an architecture decision record.",
 ],
 exam_refs=[
-"Choosing a suitable model for each task, including LLMs, small language models, multimodal models, and Foundry Tools",
-"Choosing Foundry services for generative tasks, grounding, vector search, agent workflows, and multimodal processing",
-"Choosing a retrieval and indexing approach",
+"Choose a suitable model for each task, including LLMs, small language models, multimodal models, and Foundry Tools",
+"Choose Foundry services for generative tasks, grounding, vector search, agent workflows, and multimodal processing",
+"Plan and configure Foundry resources and projects, and deploy models",
+"Apply responsible AI principles",
 ],
-scenario="""Tidewater Logistics receives thousands of customer emails, scanned delivery receipts, damage photos, and phone
-calls every week. Leadership asks for "an AI assistant that answers customers and speeds up claims." In this chapter you turn
-that sentence into a task inventory, a model-selection matrix, and a one-page reference architecture that names every Azure
-component, data flow, and trust boundary. The artifacts you create here become the design baseline for all later labs.""",
+scenario="""Tidewater Logistics wants an AI assistant for customer support, claims, and voice support.""",
 sections=[
-("Frame the Problem Before the Technology",
-"""This section introduces a repeatable requirement-framing technique: identify the actor, the decision or action the AI will
-support, the information it needs, and the consequence of a wrong answer. You will practice rewriting vague goals such as
-\"use AI for claims\" into precise statements like \"extract claim number, date, and damage description from uploaded receipts
-with at least 95% field accuracy and route low-confidence documents to a human.\"""",
-"""We also cover how to recognise problems that do not need generative AI at all. Deterministic rules, classic search, or a
-form-recognition model are often cheaper, faster, and easier to govern. Knowing when not to use an LLM is a skill the exam
-rewards through scenario questions that include tempting but unnecessary options."""),
-("Decompose Requirements into AI Tasks",
-"""Here you break a solution into discrete tasks—classify, extract, summarise, retrieve, generate, converse, act—and attach to
-each one an input modality, an output contract, a latency budget, and a quality metric. The result is a task inventory that
-makes the later model and service choices almost mechanical.""",
-"""The section explains why task decomposition matters for evaluation, cost, and safety. A single giant prompt that tries to
-do everything is hard to test and expensive to run; smaller, well-bounded tasks can be evaluated independently, assigned to
-smaller models, and monitored separately in production."""),
-("Choose the Right Model Type for Each Task",
-"""This section compares frontier LLMs, reasoning models, small language models, multimodal models, embedding models, and
-prebuilt Foundry Tools such as Language, Translator, Speech, Vision, Document Intelligence, and Content Understanding. You will
-build a selection matrix that weighs capability, context window, latency, cost per thousand tokens, regional availability,
-and data-handling requirements.""",
-"""We discuss the model catalog in Microsoft Foundry, model cards, benchmark leaderboards, and the importance of testing
-candidate models on your own evaluation set rather than relying only on public benchmarks. You will also learn when a
-fine-tuned small model can outperform a general-purpose large model for a narrow task."""),
-("Map Tasks to Foundry Services",
-"""With tasks and models identified, this section maps each task to a concrete service: Foundry Models deployments for
-generation, Azure AI Search for retrieval and vector search, Foundry Agent Service for tool-using agents, Content
-Understanding for multimodal extraction, and Azure AI Content Safety for moderation. Each mapping is accompanied by the reason
-it was chosen and the alternative that was rejected.""",
-"""You will also see how knowledge, memory, and tool integrations fit together in an agent architecture: what belongs in a
-search index, what belongs in conversation state, and what should be exposed as a callable tool with its own permissions."""),
-("Record Decisions with an Architecture Decision Record",
-"""The final section introduces a concise ADR template stored in `assets/templates/`. You will document the context, the
-decision, the options considered, the consequences, and the date of the decision—essential in a field where services and
-model versions change every few months.""",
-"""We close with a reference architecture diagram for Tidewater Logistics that identifies trust boundaries, data stores,
-identities, and network paths. Later chapters revisit this diagram as security, cost, and responsible-AI requirements are
-layered on top."""),
+("Mapping AI Capabilities to Business Needs", "Five capability areas with Tidewater examples."),
+("Azure Fundamentals for AI Engineers", "Tenant, subscription, resource group, resource; portal and code."),
+("Microsoft Foundry: The AI Development Platform", "Models, agents, tools, knowledge; resources, projects, portal."),
+("The Model Catalog and Deployment", "Catalog, model sources, deployment types, TPM quotas, throttling."),
+("Foundry Tools", "Azure Language, Speech, Translator, Document Intelligence, Content Understanding."),
+("Developer Tools and SDKs", "VS Code, Foundry Toolkit, GitHub Copilot, Foundry SDK, OpenAI API, Foundry Tools SDKs."),
+("Responsible AI Principles", "Fairness, reliability and safety, privacy and security, inclusiveness, transparency, accountability."),
+("From Requirements to Architecture: A Decision Framework", "Decision questions and the Tidewater service map."),
 ],
-tips=[
-"When a scenario stresses low latency, high volume, and a narrow task, look first at small models or prebuilt Foundry Tools before a frontier LLM.",
-"If an answer option adds generative AI to a problem that a deterministic rule solves exactly, it is usually a distractor.",
-],
-takeaways=[
-"Start with the business outcome, the user, and the cost of a wrong answer—not with a model name.",
-"Decompose solutions into small, testable AI tasks, each with an input, output contract, and metric.",
-"Choose the smallest model or most specialised Foundry Tool that meets the quality bar.",
-"Map every task to a specific Foundry service and record the rejected alternatives.",
-"Capture decisions in dated ADRs because services, models, and quotas change frequently.",
-],
-reading=[
-("Microsoft Foundry documentation", L + "ai-foundry/"),
-("Azure Well-Architected Framework: AI workloads", L + "well-architected/ai/"),
-("Azure Architecture Center: AI and machine learning", L + "architecture/ai-ml/"),
-],
+tips=[],
+takeaways=["See chapter-01.md."],
+reading=[("Microsoft Foundry documentation", "https://learn.microsoft.com/azure/foundry/")],
 figures=[
 dict(file="fig-01-1-requirement-to-architecture.svg", kind="flow", title="From requirement to architecture",
      caption="The requirement-to-architecture workflow used throughout the book",
-     nodes=["Business requirement", "Task inventory", "Model selection matrix", "Service mapping", "Architecture decision record", "Reference architecture"]),
-dict(file="fig-01-2-model-selection.svg", kind="hub", title="Model and tool options",
+     nodes=["Business requirement", "Capability mapping", "Azure and Foundry structure", "Model and tool selection", "Responsible AI review", "Architecture decision record"]),
+dict(file="fig-01-2-ai-capabilities.svg", kind="hub", title="AI capability areas",
+     caption="The five AI capability areas mapped to the Tidewater assistant",
+     nodes=["Tidewater AI assistant", "Generative AI and agents", "Natural language processing", "Speech", "Computer vision", "Information extraction"]),
+dict(file="fig-01-3-azure-hierarchy.svg", kind="layers", title="How Azure organises resources",
+     caption="The Azure hierarchy: tenant, subscription, resource group, and resource",
+     nodes=["Microsoft Entra tenant: identities and directory", "Subscription: billing boundary and quotas", "Resource group: lifecycle and access container", "Resource: Foundry resource, Azure AI Search, Storage"]),
+dict(file="fig-01-4-foundry-resource-project.svg", kind="nested", title="Foundry resource and projects",
+     caption="A Foundry resource hosts shared services and one or more projects",
+     nodes=["Foundry resource (Azure): compute, storage, quotas, Foundry Tools endpoints",
+            "Default project|Models: deployments; Agents: Agent Service; Tools: built-in, MCP; Knowledge: Foundry IQ",
+            "Additional project|Separate assets and access; Shares the resource quota; Own project endpoint",
+            "Foundry Tools|Azure Language; Azure Speech; Azure Translator; Document Intelligence; Content Understanding"]),
+dict(file="fig-01-5-foundry-portal-workflow.svg", kind="flow", title="Foundry portal workflow",
+     caption="From model discovery to a working client application",
+     nodes=["Sign in to the Foundry portal", "Find a model in the catalog", "Deploy the model", "Test in the playground", "Copy endpoint and auth details", "Call it from your app"]),
+dict(file="fig-01-6-model-selection.svg", kind="hub", title="Model and tool options",
      caption="Model and tool families available in Microsoft Foundry",
      nodes=["AI task", "Frontier LLM", "Reasoning model", "Small language model", "Multimodal model", "Embedding model", "Foundry Tools"]),
+dict(file="fig-01-7-responsible-ai.svg", kind="hub", title="Responsible AI principles",
+     caption="The six responsible AI principles applied throughout the book",
+     nodes=["Responsible AI", "Fairness", "Reliability and safety", "Privacy and security", "Inclusiveness", "Transparency", "Accountability"]),
+dict(file="fig-01-8-service-decision-flow.svg", kind="flow", title="Service decision questions",
+     caption="Questions that turn a requirement into a service choice",
+     nodes=["Exact rule possible? Use code", "Prebuilt Foundry Tool fits? Use it", "Needs own data? Add Foundry IQ", "Needs actions? Build an agent", "Pick the smallest model that passes", "Choose a deployment type"]),
 ],
 exercises=[
 dict(title="Build a Task Inventory for Tidewater Logistics",

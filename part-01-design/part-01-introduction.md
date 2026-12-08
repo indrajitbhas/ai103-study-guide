@@ -17,7 +17,7 @@ Part I lays the foundation on which every later chapter builds. Before writing p
 
 | Chapter | Title | Focus |
 |---|---|---|
-| 1 | [From Business Requirement to AI Architecture](chapter-01/chapter-01.md) | Decompose a business requirement into AI tasks, inputs, outputs, and measurable success criteria. |
+| 1 | [From Business Requirement to AI Architecture](chapter-01/chapter-01.md) | Map business needs to the five AI capability areas: generative AI and agents, natural language processing, speech, computer vision, and information extraction. |
 | 2 | [Establish the Azure and Microsoft Foundry Foundation](chapter-02/chapter-02.md) | Explain the relationship between subscriptions, resource groups, Foundry resources, projects, and connected resources. |
 | 3 | [Secure Access, Data, and Actions](chapter-03/chapter-03.md) | Configure managed identities and keyless credentials for applications, agents, and connected services. |
 | 4 | [Plan Capacity, Deployment, and Operating Costs](chapter-04/chapter-04.md) | Explain quotas, rate limits, and the relationship between tokens per minute and requests per minute. |
